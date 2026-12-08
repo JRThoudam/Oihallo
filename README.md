@@ -1,12 +1,12 @@
 # Oihallo
-MeiteilonProgramming
+### Meiteilon Programming
 
-Oihallo is an open-source programming language written in C++ that supports both Meitei Mayek and Romanized Manipuri (Meiteilon).
+Oihallo is an open-source programming language written in C++ that supports both Meitei Mayek and Romanized Manipuri (Meiteilon). 
 The project explores using Manipuri as a medium for programming and learning computer science.
 
-Oihallo v0.1 is in its early stages of development and welcomes community contributions, suggestions, and feedback. 
-The project explores using Manipuri as a medium for programming and learning computer science. 
-It aims to remove the language gap faced by Manipuri-medium learners while encouraging the preservation of linguistic, cultural, and traditional values through technology.
-Oihallo emphasizes simplicity, accessibility, and collective learning to make programming more approachable in one's mother tongue.
-Developers, students, educators, and language enthusiasts are encouraged to contribute. 
-Submit code contributions via GitHub pull requests; they will be reviewed and tested before being incorporated into the official codebase.
+Oihallo began as a personal project inspired by my research interests in molecular simulations and computational science 
+and my interest in working with my native language. A related objective is to develop a molecular simulation engine with a Meiteilon-based scripting interface.
+Through this project, I hope to make programming more approachable for Manipuri-medium learners and contribute, 
+in a small way, to the continued use of our language, culture and traditional values in modern technology.
+Oihallo v0.1 is still in its early stages of development, with an emphasis on simplicity, accessibility and collective learning.
+Contributions, suggestions and feedback are welcome. Code contributions may be submitted through GitHub pull requests and will be reviewed and tested before being incorporated into the codebase.
