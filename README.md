@@ -12,3 +12,9 @@ While initially focused on Meiteilon, the project aims to gradually expand its p
 Romanized forms will be supported, alongside native scripts where available, with guidance from speakers of the respective languages.
 Oihallo v0.1 is still in its early stages of development, with an emphasis on simplicity, accessibility and collective learning.
 Contributions, suggestions and feedback are welcome; however, they may be submitted through GitHub pull requests and will be reviewed and tested before being incorporated into the codebase.
+
+Example:
+
+ꯌꯦꯡꯒꯦ("Hello Manipur!")
+ꯌꯦꯡꯒꯦ("ꯈꯨꯔꯨꯝꯖꯔꯤ")
+yenge("Hello Manipur!")
