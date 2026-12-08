@@ -15,6 +15,8 @@ Contributions, suggestions and feedback are welcome; however, they may be submit
 
 Example:
 
-ꯌꯦꯡꯒꯦ("Hello Manipur!") 
+ꯌꯦꯡꯒꯦ("Hello Manipur!")
+
 ꯌꯦꯡꯒꯦ("ꯈꯨꯔꯨꯝꯖꯔꯤ") 
+
 yenge("Hello Manipur!") 
