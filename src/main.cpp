@@ -1,9 +1,12 @@
 #include "yenge.h"
 #include <fstream>
 #include <string>
+#include <windows.h>
 
 int main(int argc, char* argv[]){
     
+    // Enable UTF-8 output
+    SetConsoleOutputCP(CP_UTF8);
     // Check whether an input file is provided
     if (argc!=2){
         std::cerr << "Usage: oihallo <filename>\n";
