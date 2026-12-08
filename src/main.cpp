@@ -1,14 +1,4 @@
-#include <iostream>
-#include <string>
-
-void yenge(const std::string& text){
-    std::cout << text << '\n';
-}
-
-void ꯌꯦꯡꯒꯦ(const std::string& text){
-    yenge(text);
-}
-
+#include "yenge.h"
 int main(){
     yenge("Hello World!");
     ꯌꯦꯡꯒꯦ("Hello Manipur!");
