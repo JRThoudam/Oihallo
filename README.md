@@ -13,6 +13,16 @@ Romanized forms will be supported, alongside native scripts where available, wit
 Oihallo v0.1 is still in its early stages of development, with an emphasis on simplicity, accessibility and collective learning.
 Contributions, suggestions and feedback are welcome; however, they may be submitted through GitHub pull requests and will be reviewed and tested before being incorporated into the codebase.
 
+## Project Information
+
+- **Project:** Oihallo
+- **Created by:** Jyotishraj Thoudam
+- **Date of creation:** 8 December 2026
+- **First successful execution:** 8 December 2026
+- **Initial version:** v0.1
+- **Implementation language:** C++
+- **Native scripts:** Meitei Mayek and Romanized Meiteilon
+
 Example:
 
 ꯌꯦꯡꯒꯦ("Hello Manipur!")
