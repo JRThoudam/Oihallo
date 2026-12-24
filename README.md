@@ -17,6 +17,9 @@ Contributions, suggestions and feedback are welcome; however, they may be submit
 
 - **Project:** Oihallo
 - **Created by:** Jyotishraj Thoudam
+- **Developers:**
+  - Jyotishraj Thoudam
+  - Kharibam Priyojit
 - **Date of creation:** 8 December 2026
 - **First successful execution:** 8 December 2026
 - **Initial version:** v0.1
