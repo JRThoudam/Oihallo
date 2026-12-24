@@ -16,7 +16,6 @@ Contributions, suggestions and feedback are welcome; however, they may be submit
 ## Project Information
 
 - **Project:** Oihallo
-- **Created by:** Jyotishraj Thoudam
 - **Developers:**
   - Jyotishraj Thoudam
   - Kharibam Priyojit
